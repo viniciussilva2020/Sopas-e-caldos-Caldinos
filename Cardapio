@@ -1,0 +1,309 @@
+/
+│── index.html
+│── style.css
+│── script.js
+│── /img
+      └── capa-cardapio.png   (sua imagem)
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sopas e Caldos Caldinos</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="overlay">
+
+        <img src="img/capa-cardapio.png" class="logo">
+
+        <h1>Sopas e Caldos Caldinos</h1>
+
+        <p>O sabor que aquece seu dia.</p>
+
+        <a href="#cardapio" class="btn">
+            Ver Cardápio
+        </a>
+
+    </div>
+
+</header>
+
+<section id="cardapio">
+
+    <h2>Nosso Cardápio</h2>
+
+    <div class="cards">
+
+        <div class="item">
+            <h3>🥣 Caldo Verde</h3>
+            <p>Batata, couve e calabresa.</p>
+            <span>R$ 18,00</span>
+        </div>
+
+        <div class="item">
+            <h3>🍲 Caldo de Feijão</h3>
+            <p>Feijão temperado com bacon.</p>
+            <span>R$ 18,00</span>
+        </div>
+
+        <div class="item">
+            <h3>🐔 Canja de Galinha</h3>
+            <p>Frango desfiado com legumes.</p>
+            <span>R$ 20,00</span>
+        </div>
+
+        <div class="item">
+            <h3>🥩 Mocotó</h3>
+            <p>Tradicional.</p>
+            <span>R$ 22,00</span>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contato">
+
+    <h2>Peça Agora</h2>
+
+    <a href="https://wa.me/5521989831603" class="whatsapp">
+        Pedir pelo WhatsApp
+    </a>
+
+</section>
+
+<footer>
+
+    <p>
+        © 2026 Sopas e Caldos Caldinos
+    </p>
+
+    <a href="https://instagram.com/caldinos.oficial">
+        @caldinos.oficial
+    </a>
+
+</footer>
+
+</body>
+
+</html>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#1d0828;
+color:white;
+}
+
+header{
+
+height:100vh;
+
+background:url("img/capa-cardapio.png") center center no-repeat;
+
+background-size:contain;
+
+background-color:#22032d;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+}
+
+.overlay{
+
+background:rgba(0,0,0,.55);
+
+padding:40px;
+
+border-radius:20px;
+
+text-align:center;
+
+}
+
+.logo{
+
+width:220px;
+
+border-radius:20px;
+
+margin-bottom:20px;
+
+}
+
+h1{
+
+font-size:50px;
+
+color:#f5c267;
+
+}
+
+p{
+
+margin-top:10px;
+
+}
+
+.btn{
+
+display:inline-block;
+
+margin-top:30px;
+
+padding:15px 40px;
+
+background:#f5b04a;
+
+color:#3c0f4b;
+
+font-weight:bold;
+
+text-decoration:none;
+
+border-radius:50px;
+
+transition:.3s;
+
+}
+
+.btn:hover{
+
+transform:scale(1.05);
+
+}
+
+#cardapio{
+
+padding:80px 10%;
+
+}
+
+#cardapio h2{
+
+text-align:center;
+
+margin-bottom:40px;
+
+font-size:42px;
+
+color:#f5c267;
+
+}
+
+.cards{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:25px;
+
+}
+
+.item{
+
+background:#3c0f4b;
+
+padding:30px;
+
+border-radius:18px;
+
+border:1px solid #f5c267;
+
+transition:.3s;
+
+}
+
+.item:hover{
+
+transform:translateY(-8px);
+
+}
+
+.item h3{
+
+color:#ffd27b;
+
+margin-bottom:15px;
+
+}
+
+.item span{
+
+display:block;
+
+margin-top:20px;
+
+font-size:22px;
+
+font-weight:bold;
+
+color:#ffda94;
+
+}
+
+.contato{
+
+text-align:center;
+
+padding:70px;
+
+}
+
+.whatsapp{
+
+background:#25D366;
+
+padding:18px 45px;
+
+color:white;
+
+text-decoration:none;
+
+font-size:22px;
+
+border-radius:60px;
+
+display:inline-block;
+
+font-weight:bold;
+
+}
+
+footer{
+
+padding:30px;
+
+text-align:center;
+
+background:#130018;
+
+}
+
+footer a{
+
+color:#ffd27b;
+
+text-decoration:none;
+
+}
